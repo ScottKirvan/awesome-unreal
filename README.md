@@ -39,7 +39,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [MiaIA Studio](https://github.com/Agosillo/MiaIA) - An open-source Unreal Engine 5 IDE for visualizing, inspecting, and debugging neural networks in interactive 2D and 3D.
 - [MindMaker](https://github.com/krumiaa/MindMaker) - UE4 Machine Learning Toolkit.
 - [Reasonable Planning AI](https://github.com/hollsteinm/ReasonablePlanningAI) - Utility reasoning with Goal Oriented Action Planning executed in Unreal Engine.
-- [tensorflow-ue4](https://github.com/getnamo/tensorflow-ue4) - TensorFlow plugin for Unreal Engine 4.
+- [tensorflow-ue4](https://github.com/getnamo/TensorFlow-Unreal) - TensorFlow plugin for Unreal Engine 4.
 - [tensorflow2-ue4-ar](https://github.com/Allysony/tensorflow2-ue4-ar) - Augmented Reality Computer Vision Application using TensorFlow 2 and the Unreal Engine 4.23.
 - [ue5-automation](https://github.com/miracle1814/ue5-automation) - AI-driven UE5 Blueprint automation: node-level graph authoring, compile diagnostics, PIE runtime verification, and task-level undo. Supports UE 5.1 and 5.8 with prebuilt bridge DLLs.
 - [UELlama](https://github.com/mika314/UELlama) - Llama plugin for Unreal Engine 5.
@@ -58,7 +58,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [SPUD](https://github.com/sinbad/SPUD) - Steve's Persistent Unreal Data library.
 - [SQLite3UE4](https://github.com/KhArtNJava/SQLite3UE4) - SQLite3 Database Plugin for Unreal Engine 4.
 - [SUQS](https://github.com/sinbad/SUQS) - Steve's Unreal Quest System: data-driven quest system for UE4.
-- [ue4_runtimeimageloader](https://github.com/RaiaN/ue4_runtimeimageloader) - Load images and GIFs into Unreal Engine at runtime without hitches.
+- [ue4_runtimeimageloader](https://github.com/RaiaN/RuntimeImageLoader) - Load images and GIFs into Unreal Engine at runtime without hitches.
 - [ue4-export-nav-data](https://github.com/hxhb/ue4-export-nav-data) - Export ue4 navigation data to outside.
 - [ue4-protobuf](https://github.com/hxhb/ue4-protobuf) - This is an Unreal Engine 4 plugin that integrates Protobuf into the project without requiring you to add system PATH or anything else.
 - [UEAssimp](https://github.com/irajsb/UE4_Assimp) - Assimp Mesh Importer for UE.
@@ -76,7 +76,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 - [ALIS](https://github.com/fallintodusk/alis) - Open-source UE5 survival game with modular C++ gameplay and editor plugins, data-driven JSON definitions, AI-agent-friendly flows.
 - [Arc Activities](https://github.com/punyhumangames/ArcActivities) - An Activity and Quest system with a custom editor graph for creating gameplay activities for UE5.
-- [ArticyImporterForUnreal](https://github.com/ArticySoftware/ArticyImporterForUnreal) - Articy Importer plugin for the Unreal Engine 4.
+- [ArticyImporterForUnreal](https://github.com/ArticySoftware/Articy3ImporterForUnreal) - Articy Importer plugin for the Unreal Engine 4.
 - [Artillery](https://github.com/OversizedSunCoreDev/ArtilleryEco) - Determinism, abilities, threaded input processing, and state management primitives married to a core set of basic tools used to bind to a weapon, character, entity, effect, or actor in a compositional and elegant way.
 - [Bomber](https://github.com/JanSeliv/Bomber) - This project could be useful for learners, demonstrating a clean code base, the newest UE5 features, and multiplayer functionalities.
 - [Dialogue System](https://gitlab.com/NotYetGames/DlgSystem) - The Dialogue System Plugin allows you to create simple as well as multi-branch dialogoues with the help of a graph editor.
@@ -85,7 +85,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [MounteaDialogueSystem](https://github.com/Mountea-Framework/MounteaDialogueSystem) - Modular dialogue system plugin for Unreal Engine.
 - [PsRealVehicle](https://github.com/PushkinStudio/PsRealVehicle) - The plugin for Unreal Engine 4 with simple force-driven vehicle simulation.
 - [RemAbilityUtility](https://github.com/RemRemRemRe/RemAbilityUtility) - Utilities for gameplay ability system.
-- [UE4-CustomGravityPlugin](https://github.com/mhousse1247/UE4-CustomGravityPlugin) - Unreal Engine 4 : Custom Gravity Plugin.
+- [UE4-CustomGravityPlugin](https://github.com/HoussineMehnik/UE4-CustomGravityPlugin) - Unreal Engine 4 : Custom Gravity Plugin.
 - [ue4-targetsystemplugin](https://github.com/mklabs/ue4-targetsystemplugin) - UE4 Dark Souls inspired Camera Lock On / Targeting system plugin.
 - [UnrealSandboxTerrain](https://github.com/bw2012/UnrealSandboxTerrain) - Smooth voxel terrain plugin.
 - [WeaponTrace-Unreal](https://github.com/getnamo/WeaponTrace-Unreal) - WeaponTracing plugin for reliable melee combat.
@@ -100,14 +100,14 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### Movement, Camera & Physics
 
-- [ALS-Community](https://github.com/dyanikoglu/ALS-Community) - Replicated and optimized community version of Advanced Locomotion System V4 for Unreal Engine 4.26 with additional bug fixes.
+- [ALS-Community](https://github.com/PanicPetal/ALS-Community) - Replicated and optimized community version of Advanced Locomotion System V4 for Unreal Engine 4.26 with additional bug fixes.
 - [ALS-Refactored](https://github.com/Sixze/ALS-Refactored) - Completely reworked and improved C++ version of Advanced Locomotion System V4.
 - [Box3DUnreal](https://github.com/alattanzio/Box3DUnreal) - Box3D Physics for Unreal Engine.
 - [Editor-Camera-Position](https://github.com/zompi2/EditorCameraPositionUE4) - Editor plugin for convenient control of camera position in the editor view.
 - [Fresh Cooked Tweens](https://github.com/jdcook/fresh_cooked_tweens) - A tweening library for Unreal Engine that provide convenient curve equations to ease a value between a start and end, like a position, scale, color, anything you want to smoothly change.
-- [GASP-ALS](https://github.com/PolygonHive/GASP-ALS) - Game Animation Sample with ALS Layering.
+- [GASP-ALS](https://github.com/PolygonHive/GASPALS) - Game Animation Sample with ALS Layering.
 - [KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics) - Simple fake Physics for UnrealEngine4.
-- [LeapUnreal](https://github.com/leapmotion/leapunreal) - Leap Motion SDK for the Unreal Engine.
+- [LeapUnreal](https://github.com/ultraleap/UnrealPlugin) - Leap Motion SDK for the Unreal Engine.
 - [MallangPhysics](https://github.com/wjsekrud/MallangPhysics) - Soft body plugin for UE 5.6-5.8: hands and objects dent, bulge and drag skeletal and static meshes, and the flesh jiggles, computed on the GPU (MIT).
 - [Morphs Player](https://github.com/JanSeliv/MorphsPlayer) - A plugin that allows to play Morph Targets directly on the animation track of your skeletal mesh.
 - [Pawn](https://github.com/BoredEngineer/MMT_Plugin) - Machinery Modelling Toolkit (Plugin for UE4).
@@ -115,7 +115,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [PredictedMovement](https://github.com/Vaei/PredictedMovement) - CMC extended for predicted abilities.
 - [SMN2](https://github.com/Reddy-dev/SMN2) - Character Movement Network Prediction easily accessible in UE5 Blueprints!
 - [Swipe](https://github.com/getsetgames/Swipe) - A plugin for Unreal Engine 4 that exposes swipes on mobile devices as events in blueprint.
-- [UE-BUITween](https://github.com/benui-dev/UE-BUITween) - UI Tweening Libary for Unreal Engine UMG UI. Create simple tweens for UMG widgets from C++.
 - [UnrealJolt](https://github.com/Yadhu-S/UnrealJolt) - Jolt physics integration (Plugin) for Unreal Engine 5 (UE5).
 
 ### Networking & Online Services
@@ -124,8 +123,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [AdvancedSessionsPlugin](https://github.com/mordentral/AdvancedSessionsPlugin) - Advanced Sessions Plugin for UE4.
 - [ble-utilities-unreal](https://github.com/NinevaStudios/ble-utilities-unreal) - This is Unreal Engine plugin that allows to scan for BLE devices with Cycling Power service running, connect to one of them and subscribe for its notifications.
 - [colyseus-unreal](https://github.com/charisma-ai/colyseus-unreal) - Colyseus Multiplayer SDK for Unreal Engine.
-- [Fetch](https://github.com/GameDev4K/unreal-fetch) - A Simple HTTP client for Blueprints & JSON inspired by the Fetch API.
-- [GGPOUE4](https://github.com/BwdYeti/GGPOUE4) - Unreal Engine 4 plugin port of GGPO.
+- [Fetch](https://github.com/GDi4K/unreal-fetch) - A Simple HTTP client for Blueprints & JSON inspired by the Fetch API.
+- [GGPOUE4](https://github.com/BwdYeti/GGPOUE) - Unreal Engine 4 plugin port of GGPO.
 - [InfraworldRuntime](https://github.com/vizor-games/InfraworldRuntime) - A solution that enables Unreal Engine 4 to work with Google gRPC services from either C++ or Blueprints.
 - [LocusReplicationGraph](https://github.com/locus84/LocusReplicationGraph) - Simple Unity Addressables Alternative That Supports Synchronized API And Memory Management.
 - [mqtt-utilities-unreal](https://github.com/NinevaStudios/mqtt-utilities-unreal) - MqttUtilities is a plugin for Unreal Engine intended to expose MQTT client functionality to blueprints.
@@ -133,10 +132,10 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [PsWebServer](https://github.com/PushkinStudio/PsWebServer) - Civet web server integration plugin for Unreal Engine 4.
 - [RedwoodPlugins](https://github.com/RedwoodMMO/RedwoodPlugins) - Unreal plugins to support the Redwood Multiplayer Backend.
 - [Socketer](https://github.com/How2Compute/Socketer) - A TCP socket blueprint library for Unreal Engine 4!
-- [socketio-client-ue4](https://github.com/getnamo/socketio-client-ue4) - Socket.io client plugin for Unreal Engine 4.
+- [socketio-client-ue4](https://github.com/getnamo/SocketIOClient-Unreal) - Socket.io client plugin for Unreal Engine 4.
 - [SplatterVault Unreal SDK](https://github.com/splattervault/unreal-sdk) - Player sign-in (guests, email, Steam, Meta Quest), player data, in-game store, and dedicated server helpers for Unreal Engine 5.
-- [tcp-ue4](https://github.com/getnamo/tcp-ue4) - Convenience TCP wrapper for Unreal Engine 4.
-- [udp-ue4](https://github.com/getnamo/udp-ue4) - Convenience UDP wrapper for Unreal Engine 4.
+- [tcp-ue4](https://github.com/getnamo/TCP-Unreal) - Convenience TCP wrapper for Unreal Engine 4.
+- [udp-ue4](https://github.com/getnamo/UDP-Unreal) - Convenience UDP wrapper for Unreal Engine 4.
 - [UE-DSSPlugin](https://github.com/sha3sha3/UE-DSSPlugin) - Scalable MMO servers instantiation, dungeon instantiation and player balancing subsystem for Unreal Engine.
 - [UE-EasyKafka](https://github.com/sha3sha3/UE-EasyKafka) - EasyKafka is a Kafka/Redpanda client sub-system for Unreal Engine. It supports producing and consuming records through blueprint and C++.
 - [UE4GameJoltAPI](https://github.com/Ogniok/UE4GameJoltAPI) - A project including a plugin that allows you to use GameJolt's Game API to unlock achievements and post highscores to your GameJolt Page.
@@ -183,13 +182,13 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [LocHub](https://github.com/DmVergasov/LocHub) - AI-assisted localization in the editor: translate with your own AI provider or a local model, auto-check format arguments and plural forms, review, and pull back into Unreal's archives (UE 5.6–5.8; source-available, free for non-commercial use).
 - [MDFastBinding](https://github.com/DoubleDeez/MDFastBinding) - A versatile and performant alternative to property bindings for designer-friendly workflows in UE5.1+.
 - [MeshWidgets](https://github.com/skeskinen/MeshWidgets) - UE 4.13 plugin for UMG & Slate widgets on StaticMesh surface.
-- [Noesis/UE4Plugin](https://github.com/Noesis/UE4Plugin) - NoesisGUI Integration to UE4.
+- [Noesis/UE4Plugin](https://github.com/Noesis/UnrealPlugin) - NoesisGUI Integration to UE4.
 - [React-UMG](https://github.com/ncsoft/React-UMG) - A React renderer for Unreal Motion Graphics With Unreal.js.
 - [RemWidgetComponent](https://github.com/RemRemRemRe/RemWidgetComponent) - Component for user widget.
 - [RemWidgetComponentEditor](https://github.com/RemRemRemRe/RemWidgetComponentEditor) - Editor customization for RemWidgetComponent.
 - [Settings Widget Constructor](https://github.com/JanSeliv/SettingsWidgetConstructor) - A plugin that automatically generates a UI for your game settings.
-- [UE4-BYGLocalization](https://github.com/BraceYourselfGames/UE4-BYGLocalization) - Simple CSV localization system for Unreal Engine 4.
-- [ue4-uitween](https://github.com/benui-dev/ue4-uitween) - Unreal 4 UMG UI tweening library in C++.
+- [UE4-BYGLocalization](https://github.com/BraceYourselfGames/UE-BYGLocalization) - Simple CSV localization system for Unreal Engine 4.
+- [UE-BUITween](https://github.com/benui-dev/UE-BUITween) - UI tweening library for Unreal Engine UMG widgets in C++.
 - [UE4GamepadUMG](https://github.com/EverNewJoy/UE4GamepadUMG) - Unreal Engine 4 gamepad plugin so you can use a gamepad like a mouse in UMG.
 - [UMG Outliner](https://github.com/ichenpipi/UMGOutliner) - Unreal Engine 5 (UE5) editor plugin for inspecting and debugging live UMG widgets in PIE: widget tree, viewport picking, live property editing, and Sequencer animation preview.
 - [UnrealImGui](https://github.com/segross/UnrealImGui) - Unreal plug-in that integrates Dear ImGui framework into Unreal Engine 4.
@@ -199,7 +198,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 - [AsyncLoadingScreen](https://github.com/truong-bui/AsyncLoadingScreen) - Async Loading Screen is a free and open-source plugin for Unreal Engine. Async Loading Screen allows you to easily configure a Loading Screen System in the project settings, and automatically add a Loading Screen whenever you open a new level, without Level Streaming.
 - [EnhancedCodeFlow](https://github.com/zompi2/UE4EnhancedCodeFlow) - Drastically improves the quality of life during the implementation of game flow in C++.
-- [global-event-system-ue4](https://github.com/getnamo/global-event-system-ue4) - A loosely coupled internal global event system (GES) plugin for the Unreal Engine. Aims to solve cross-map and cross-blueprint communication for reliable and inferable event flow.
+- [global-event-system-ue4](https://github.com/getnamo/GlobalEventSystem-Unreal) - A loosely coupled internal global event system (GES) plugin for the Unreal Engine. Aims to solve cross-map and cross-blueprint communication for reliable and inferable event flow.
 - [Hermes](https://github.com/jorgenpt/Hermes) - An Unreal Engine plugin that allows direct (deep) links into the UE4 editor.
 - [HoudiniEngineForUnreal](https://github.com/sideeffects/HoudiniEngineForUnreal) - Houdini Engine for Unreal Engine is a plug-in that allows integration of Houdini technology into Unreal.
 - [MDMetaDataEditor](https://github.com/DoubleDeez/MDMetaDataEditor) - Unreal Engine 5.1+ plugin to enable editing meta data of Blueprint Properties, Functions, and Function and Event Parameters.
@@ -213,14 +212,14 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [StevesUEHelpers](https://github.com/sinbad/StevesUEHelpers) - A plugin adding a bunch of common helper functionality that I use in my UE projects.
 - [SuperluminalPlugin](https://github.com/kitelightning/SuperluminalPlugin) - UE4 Plugin for Superluminal Profiler.
 - [UE-EasyJWT](https://github.com/sha3sha3/UE-EasyJWT) - JWT wrapper (Engine Sub-system) for Unreal Engine.
-- [Ue4MarchingCubes](https://github.com/mikhomak/Ue4MarchingCubes) - 3D Perlin Noise using Marching cubes algorithm for Unreal Engine 4.
-- [unreal-bp-csv-parsing](https://github.com/IncantaGames/unreal-bp-csv-parsing) - Unreal Engine plugin that adds CSV parsing blueprint nodes.
+- [Ue4MarchingCubes](https://github.com/mishanyaqq/Ue4MarchingCubes) - 3D Perlin Noise using Marching cubes algorithm for Unreal Engine 4.
+- [unreal-bp-csv-parsing](https://github.com/Incanta/unreal-bp-csv-parsing) - Unreal Engine plugin that adds CSV parsing blueprint nodes.
 - [UnrealFastNoise](https://github.com/midgen/UnrealFastNoise) - Modular, Blueprint-friendly noise generation for UE4.
 - [UnrealFastNoise2](https://github.com/DoubleDeez/UnrealFastNoise2) - A plugin that wraps [FastNoise2](https://GitHub.com/Auburn/FastNoise2), allowing you to use the FastNoise2 library in blueprints.
 - [VictoryPlugin](https://github.com/EverNewJoy/VictoryPlugin) - Rama's Victory BP Plugin.
 - [ViewportManager](https://github.com/jackcayc924/ViewportManager) - A C++ based plugin for Unreal Engine that allows for multiple customizable viewports.
 - [WhatsMyPublicIP-ue4-plugin](https://github.com/alexhajdu/WhatsMyPublicIP-ue4-plugin) - In case you need to get your public IP - this can help. C++ and Blueprints.
-- [ZipUtility Plugin](https://github.com/getnamo/ZipUtility-ue4) - Event driven 7zip utility plugin for Unreal Engine 4.
+- [ZipUtility Plugin](https://github.com/getnamo/ZipUtility-Unreal) - Event driven 7zip utility plugin for Unreal Engine 4.
 
 ### World & Environment
 
@@ -229,9 +228,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [DungeonGenerator](https://github.com/orfeasel/DungeonGenerator) - An Unreal Engine 4 Dungeon Generator.
 - [Greebler](https://github.com/alexismorin/Greebler) - UE4 and Unity plugin to automatically add rubble in the nooks and crannies of your scene.
 - [ProceduralDungeon](https://github.com/BenPyton/ProceduralDungeon) - This is an Unreal Engine 4/5 plugin to generate procedural dungeon.
-- [RuntimeMeshComponent](https://github.com/Koderz/RuntimeMeshComponent) - Unreal Engine 4 plugin component for rendering runtime generated content.
-- [StreetMap](https://github.com/ue4plugins/StreetMap) - Import OpenStreetMap data into Unreal Engine 4.
-- [VoxelPlugin](https://github.com/Phyronnaz/VoxelPlugin) - Voxel plugin for Unreal Engine.
+- [StreetMap](https://github.com/MikeFricker/StreetMap) - Import OpenStreetMap data into Unreal Engine 4.
+- [VoxelPlugin](https://github.com/VoxelPlugin/VoxelPluginFreeLegacy) - Voxel plugin for Unreal Engine.
 
 ## Tools & Integrations
 
@@ -240,13 +238,13 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [game-ci](https://github.com/game-ci) - Open-source CI/CD tooling covering Unreal Engine (via RunUAT/BuildCookRun against your own licensed image), Unity, and Godot: GitHub Actions, a multi-provider build orchestrator (self-hosted, AWS, Kubernetes, and more), and a CLI.
 - [Nuke.Unreal](https://github.com/microdee/Nuke.Unreal) - C# scriptable workflow for automating Unreal Engine project tasks embracing the [Nuke](https://nuke.build) target graph and fluent API tool bindings.
 - [UE_QuickLaunch](https://github.com/ScottKirvan/UE_QuickLaunch) - A right-click UE project creator/launcher for Windows File Explorer.
-- [UE4-Binary-Builder](https://github.com/ryanjon2040/UE4-Binary-Builder) - An application designed to create installed Unreal Engine builds (aka Rocket builds) from Unreal Engine GitHub source.
+- [UE4-Binary-Builder](https://github.com/ryanjon2040/Unreal-Binary-Builder) - An application designed to create installed Unreal Engine builds (aka Rocket builds) from Unreal Engine GitHub source.
 - [ue4-docker](https://github.com/adamrehn/ue4-docker) - Windows and Linux containers for Unreal Engine 4.
 - [UnrealVersionChanger](https://github.com/Gradess2019/UnrealVersionChanger) - Simple tool for faking UE version for Epic Games Store so we can install outdated / non-upgraded plugins to newer UE version without installing old UE.
 
 ### IDE & DCC Extensions
 
-- [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/Mr-Mannequins-Tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
+- [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
 - [Retargeting Mixamo Animation Tool](https://terribilisstudio.fr/?section=MC) - Local Windows tool for converting Mixamo FBX rigs and animations for Unreal Engine, MetaHumans, and custom skeletons.
 - [sublime-unreal-snippets](https://github.com/awforsythe/sublime-unreal-snippets) - A collection of Sublime Text 3 snippets for writing Unreal Engine 4 game code.
 - [unreal-engine-skills](https://github.com/multipliedtwice/unreal-engine-skills) - Open-source agent skills (Claude Code, Codex, Gemini CLI) correcting common AI coding mistakes for Unreal Engine 5.9.
@@ -277,7 +275,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### Project & Plugin Templates
 
 - [Nano](https://github.com/pfist/Nano) - A tiny template for tiny Unreal games.
-- [PluginTemplate](https://github.com/Sythenz/PluginTemplate) - A basic Unreal Template with Editor and Runtime Module.
+- [PluginTemplate](https://github.com/shaderwitch/PluginTemplate) - A basic Unreal Template with Editor and Runtime Module.
 - [RemMyBlank](https://github.com/RemRemRemRe/RemMyBlank) - Blank Unreal Engine plugin template.
 - [TP_2DSideScrollerBP](https://github.com/CobraCodeDev/TP_2DSideScrollerBP) - Basic 2D side scroller Blueprint template for Unreal Engine 5.
 
@@ -293,11 +291,11 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [MassSample](https://github.com/Megafunk/MassSample) - Community Mass Sample.
 - [Narxim-GAS-Example](https://github.com/Narxim/Narxim-GAS-Example) - A basic setup for using Epic's Gameplay Ability System.
 - [OceanProject](https://github.com/UE4-OceanProject/OceanProject) - An Ocean Simulation project for Unreal Engine 4.
-- [OpenLand](https://github.com/GameDev4K/unreal-open-land) - An OpenSource Landscape Auto Material.
+- [OpenLand](https://github.com/GDi4K/unreal-openland) - An OpenSource Landscape Auto Material.
 - [ParagonUIPrototyping](https://github.com/roman-dzieciol/ParagonUIPrototyping) - Paragon UI Prototyping using UE4.11 UMG.
 - [Quests](https://github.com/angelhodar/OpenRPG_Quest) - Efficient and rich featured quests system for Unreal Engine 4.
 - [Stats + Attributes](https://github.com/angelhodar/OpenRPG_Stats) - A powerful stats, attributes, leveling system and much more for Unreal Engine 4!
-- [UE4-AuroraEffect](https://github.com/Hideous/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
+- [UE4-AuroraEffect](https://github.com/Andicraft/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
 - [ue4-canvas-gui](https://github.com/MaddyOff/ue4-canvas-gui) - It's a simple Canvas GUI for Unreal Engine 4 with mouse operation.
 - [UE5-StylizedPostProcess](https://github.com/ymt3d/UE5-StylizedPostProcess) - Stylized Post Process for Unreal Engine 5.
 - [UMG-MoveableWindow](https://github.com/insthync/UMG-MoveableWindow) - Draggable UMG window widget example for Unreal Engine.
@@ -315,7 +313,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [How to use Claude Code with Unreal Engine](https://starterloot.com/guides/how-to-use-claude-code-with-unreal-engine/) - Beginner setup guide for connecting Claude Code to Unreal Editor with Epic's Unreal MCP plugin.
 - [RespawnStack](https://respawnstack.com/) - Curated directory of AI tools for game development (art, audio, code, production).
 - [UE4-CheatSheet](https://github.com/jbtronics/UE4-CheatSheet) - An Cheat Sheet for Unreal Engine 4 C++ programming, licensed under CC BY-NC-SA 4.0.
-- [UE4-Plugin-Resources](https://github.com/Sythenz/UE4-Plugin-Resources) - A list of community resources for Slate, Graphs, and UE4 Plugin Development.
+- [UE4-Plugin-Resources](https://github.com/shaderwitch/UE4-Plugin-Resources) - A list of community resources for Slate, Graphs, and UE4 Plugin Development.
 - [unrealcpp](https://github.com/Harrison1/unrealcpp) - Unreal Engine 4 C++ examples.
 
 ## Footnotes

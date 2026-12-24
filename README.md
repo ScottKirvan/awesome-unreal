@@ -52,14 +52,13 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### Data, Serialization & Databases
 
 - [DataConfig](https://github.com/slowburn-dev/DataConfig) - Serialization framework for Unreal Engine Property System that just works!
-- [FreeXml](https://gitlab.com/f2p-entertainment/plugins/ue4/xmlparser) - A simple plugin exposing Unreal's xml parsing capabilities to Blueprints.
 - [MySQLConnectorUE4Plugin](https://github.com/KhArtNJava/MySQLConnectorUE4Plugin) - MySQL Database Connector Plugin for Unreal Engine 4.
 - [RuntimeMeshLoader](https://github.com/Chrizey91/RuntimeMeshLoader) - A pluging for Unreal Engine 4, which allows to import meshes during runtime.
 - [ServerRecast](https://github.com/darkwere/ServerRecast) - UE4 plugin for navmesh export.
 - [SPUD](https://github.com/sinbad/SPUD) - Steve's Persistent Unreal Data library.
 - [SQLite3UE4](https://github.com/KhArtNJava/SQLite3UE4) - SQLite3 Database Plugin for Unreal Engine 4.
 - [SUQS](https://github.com/sinbad/SUQS) - Steve's Unreal Quest System: data-driven quest system for UE4.
-- [ue4_runtimeimageloader](https://github.com/RaiaN/ue4_runtimeimageloader) - About.
+- [ue4_runtimeimageloader](https://github.com/RaiaN/ue4_runtimeimageloader) - Load images and GIFs into Unreal Engine at runtime without hitches.
 - [ue4-export-nav-data](https://github.com/hxhb/ue4-export-nav-data) - Export ue4 navigation data to outside.
 - [ue4-protobuf](https://github.com/hxhb/ue4-protobuf) - This is an Unreal Engine 4 plugin that integrates Protobuf into the project without requiring you to add system PATH or anything else.
 - [UEAssimp](https://github.com/irajsb/UE4_Assimp) - Assimp Mesh Importer for UE.
@@ -145,7 +144,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [UE4MasterServer](https://github.com/RyroNZ/UE4MasterServer) - This is a plugin for Unreal Engine 4 that adds server registration, deregistration etc with a master server.
 - [UE4TcpSocketPlugin](https://github.com/CodeSpartan/UE4TcpSocketPlugin) - Tcp Socket Plugin facilitates communication with a TCP server in blueprints or in code.
 - [UEWebsocket](https://github.com/kristjanvalur/UEWebsocket) - Unreal Engine 4 WebSocket plugin for both c++ and blueprint developer.
-- [Unreal Engine 4 - GameJolt API Plugin](https://gitlab.com/f2p-entertainment/plugins/ue4/gj/ue4-gamejoltapi) - This plugin adds Blueprint nodes to use the GameJolt API.
+- [Unreal Engine 4 - GameJolt API Plugin](https://github.com/freezernick/ue-gjapi-core) - GameJolt API integration for Unreal Engine Blueprints.
 - [Unreal-SignalR](https://github.com/FrozenStormInteractive/Unreal-SignalR) - SignalR client for Unreal Engine.
 - [VaRest](https://github.com/ufna/VaRest) - REST API plugin for Unreal Engine 4 - we love restfull backend and JSON communications!
 
@@ -209,7 +208,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ProjectExodus](https://github.com/NegInfinity/ProjectExodus) - Project Exodus - Unity to Unreal scene/project transfer tool.
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemCommon](https://github.com/RemRemRemRe/RemCommon) - Common utilities for gameplay in Unreal Engine.
-- [RemMyBlank](https://github.com/RemRemRemRe/RemMyBlank) - My plugin template.
 - [RemRanges](https://github.com/RemRemRemRe/RemRanges) - Combination of IGRanges and ranges-v3 for Unreal.
 - [Seele-art-unreal](https://github.com/SeeleAI/Seele-art-unreal) - Unreal Engine 5 Editor plugin for importing validated Seele Web FBX and texture transfers into local projects.
 - [StevesUEHelpers](https://github.com/sinbad/StevesUEHelpers) - A plugin adding a bunch of common helper functionality that I use in my UE projects.
@@ -249,6 +247,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### IDE & DCC Extensions
 
 - [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/Mr-Mannequins-Tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
+- [Retargeting Mixamo Animation Tool](https://terribilisstudio.fr/?section=MC) - Local Windows tool for converting Mixamo FBX rigs and animations for Unreal Engine, MetaHumans, and custom skeletons.
 - [sublime-unreal-snippets](https://github.com/awforsythe/sublime-unreal-snippets) - A collection of Sublime Text 3 snippets for writing Unreal Engine 4 game code.
 - [unreal-engine-skills](https://github.com/multipliedtwice/unreal-engine-skills) - Open-source agent skills (Claude Code, Codex, Gemini CLI) correcting common AI coding mistakes for Unreal Engine 5.9.
 - [Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) - Open-source MCP server connecting AI agents (Claude, Cursor, GitHub Copilot, Gemini, and more) to Unreal Engine 5.7, editor and runtime (C++ plugin + .NET sidecar).
@@ -279,7 +278,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 - [Nano](https://github.com/pfist/Nano) - A tiny template for tiny Unreal games.
 - [PluginTemplate](https://github.com/Sythenz/PluginTemplate) - A basic Unreal Template with Editor and Runtime Module.
-- [TP_2DSideScrollerBP](https://github.com/CobraCodeDev/TP_2DSideScrollerBP) - Open-source Unreal Engine resource.
+- [RemMyBlank](https://github.com/RemRemRemRe/RemMyBlank) - Blank Unreal Engine plugin template.
+- [TP_2DSideScrollerBP](https://github.com/CobraCodeDev/TP_2DSideScrollerBP) - Basic 2D side scroller Blueprint template for Unreal Engine 5.
 
 ### Sample Games & Systems
 
@@ -300,7 +300,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [UE4-AuroraEffect](https://github.com/Hideous/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
 - [ue4-canvas-gui](https://github.com/MaddyOff/ue4-canvas-gui) - It's a simple Canvas GUI for Unreal Engine 4 with mouse operation.
 - [UE5-StylizedPostProcess](https://github.com/ymt3d/UE5-StylizedPostProcess) - Stylized Post Process for Unreal Engine 5.
-- [UMG-MoveableWindow](https://github.com/insthync/UMG-MoveableWindow) - Open-source Unreal Engine resource.
+- [UMG-MoveableWindow](https://github.com/insthync/UMG-MoveableWindow) - Draggable UMG window widget example for Unreal Engine.
 - [UMG-ResizableWidget](https://github.com/MWadstein/UMG-ResizableWidget) - Resizable Widget for UMG for Unreal Engine 4.
 - [Unreal-UMG-3DObjectInWidget](https://github.com/Tolc/Unreal-UMG-3DObjectInWidget) - A simple Unreal Engine 4 project (precisely 4.7.4) showing how to render a 3D object/mesh in a UMG widget.
 
@@ -309,7 +309,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### Guides, Cheat Sheets & Reference
 
 - [awesome-unreal](https://github.com/insthync/awesome-unreal) - Categorized collection of open-source Unreal Engine 4 and 5 repositories.
-- [Game Development & Unreal Engine Programming Guide](https://github.com/ikrima/gamedevguide) - Https://ikrima.dev.
+- [Game Development & Unreal Engine Programming Guide](https://github.com/ikrima/gamedevguide) - Comprehensive Unreal Engine and game development programming guide (ikrima.dev).
 - [GASDocumentation](https://github.com/tranek/GASDocumentation) - My understanding of Unreal Engine 4's GameplayAbilitySystem plugin with a simple multiplayer sample project.
 - [Guide-UnrealEngine](https://github.com/MrRobinOfficial/Guide-UnrealEngine) - This repository is designed to help developers learn how to get started with Unreal Engine. This project includes tutorials and examples for using these tools with the Unreal Engine and C++.
 - [How to use Claude Code with Unreal Engine](https://starterloot.com/guides/how-to-use-claude-code-with-unreal-engine/) - Beginner setup guide for connecting Claude Code to Unreal Editor with Epic's Unreal MCP plugin.

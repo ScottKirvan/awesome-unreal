@@ -9,6 +9,7 @@ Repositories from the main list that have been archived on GitHub.
 - [BLUI](https://github.com/AaronShea/BLUI) - Rich HTML UI engine for UE4.
 - [EasyJsonParser](https://github.com/ayumax/EasyJsonParser) - Json parse library for Unreal Engine.
 - [EasyXMLParser](https://github.com/ayumax/EasyXMLParser) - Xml parse library for Unreal Engine.
+- [FreeXml](https://github.com/freezernick/ue-xml-core) - Free plugin allowing parsing of XML files in Blueprints.
 - [MixedReality-UXTools-Unreal](https://github.com/microsoft/MixedReality-UXTools-Unreal) - UX tools and components for developing Mixed Reality applications in UE4.
 - [myo-ue4](https://github.com/getnamo/myo-ue4) - Myo Plugin for Unreal Engine 4.
 - [ObjectDeliverer](https://github.com/ayumax/ObjectDeliverer) - A data transmission / reception library for Unreal Engine (C ++, Blueprint).

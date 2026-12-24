@@ -210,7 +210,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [RemCommon](https://github.com/RemRemRemRe/RemCommon) - Common utilities for gameplay in Unreal Engine.
 - [RemRanges](https://github.com/RemRemRemRe/RemRanges) - Combination of IGRanges and ranges-v3 for Unreal.
 - [StevesUEHelpers](https://github.com/sinbad/StevesUEHelpers) - A plugin adding a bunch of common helper functionality that I use in my UE projects.
-- [SuperluminalPlugin](https://github.com/kitelightning/SuperluminalPlugin) - UE4 Plugin for Superluminal Profiler.
 - [UE-EasyJWT](https://github.com/sha3sha3/UE-EasyJWT) - JWT wrapper (Engine Sub-system) for Unreal Engine.
 - [UnrealFastNoise](https://github.com/midgen/UnrealFastNoise) - Modular, Blueprint-friendly noise generation for UE4.
 - [UnrealFastNoise2](https://github.com/DoubleDeez/UnrealFastNoise2) - A plugin that wraps [FastNoise2](https://GitHub.com/Auburn/FastNoise2), allowing you to use the FastNoise2 library in blueprints.
@@ -256,6 +255,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [Mint Polycount Checker](https://mint.gg/polycount-checker) - Free in-browser GLB/glTF triangle, vertex, draw-call, texture-memory and file-size counter with per-platform budget verdicts, useful before importing assets into Unreal Engine.
 - [optick](https://github.com/bombomby/optick) - C++ Profiler For Games.
 - [PortXR](https://github.com/EncidXVII/PortXR) - Open-source VR mod for existing Unreal Engine 4.22 to 5.6, Unity and Godot games: stereo rendering and motion controls through OpenXR, added and removed per game from a desktop app. Early access; Unreal Engine support is experimental.
+- [SuperluminalPlugin](https://github.com/kitelightning/SuperluminalPlugin) - UE4 Plugin for Superluminal Profiler.
 - [UAssetAPI](https://github.com/atenfyr/UAssetAPI) - A low-level .NET library for reading and writing Unreal Engine 4 game assets.
 - [ue-remote-exec](https://github.com/rfioly/ue-remote-exec) - Dependency-free Python client for the editor's built-in Python Remote Execution channel, plus a diagnostic that bisects discovery failures and a write-up of five undocumented traps in the protocol.
 - [ue5-doctor](https://veristrux.com/ue5-doctor-demo.html) - Free zero-signup browser analyzer (and commercial CLI) for Unreal Engine 5.4-5.9 UBT, UAT, and Cook logs; maps `LNK2019`/`LNK2001` errors to missing `Build.cs` modules, flags memory-heavy `DefaultEngine.ini` settings, and checks `.uproject` plugin bloat.

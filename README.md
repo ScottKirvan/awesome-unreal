@@ -249,7 +249,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### IDE & DCC Extensions
 
 - [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/Mr-Mannequins-Tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
-- [Retargeting Mixamo Animation Tool](http://terribilisstudio.fr/converter) - Open-source Unreal Engine resource.
 - [sublime-unreal-snippets](https://github.com/awforsythe/sublime-unreal-snippets) - A collection of Sublime Text 3 snippets for writing Unreal Engine 4 game code.
 - [unreal-engine-skills](https://github.com/multipliedtwice/unreal-engine-skills) - Open-source agent skills (Claude Code, Codex, Gemini CLI) correcting common AI coding mistakes for Unreal Engine 5.9.
 - [Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) - Open-source MCP server connecting AI agents (Claude, Cursor, GitHub Copilot, Gemini, and more) to Unreal Engine 5.7, editor and runtime (C++ plugin + .NET sidecar).

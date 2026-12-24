@@ -44,9 +44,10 @@ jobs:
               counts[c] = counts.get(c, 0) + 1
           errors = []
           checked = []
+          toc_re = re.compile(r"^[-*]\s+\[[^\]]+\]\(#[^)]+\)$")
           bullet_re = re.compile(r"^[-*]\s+\[([^\]]+)\]\((https?://[^\s)]+)\)(?:\s+[-–—]{1,2}\s+.+)?$")
           for line in added_lines:
-              if not line or line.startswith("#") or not (line.startswith("- ") or line.startswith("* ")):
+              if not line or line.startswith("#") or not (line.startswith("- ") or line.startswith("* ")) or toc_re.match(line):
                   continue
               m = bullet_re.match(line)
               if not m:
@@ -66,6 +67,11 @@ jobs:
                           errors.append(f"URL returned HTTP {resp.status}: `{url}`")
                       else:
                           checked.append(f"- `{name}` ({url}) -> HTTP {resp.status} OK")
+              except urllib.error.HTTPError as exc:
+                  if exc.code == 403:
+                      checked.append(f"- `{name}` ({url}) -> HTTP 403 (bot-protected; verify manually)")
+                  else:
+                      errors.append(f"URL unreachable (`{url}`): {exc}")
               except Exception as exc:
                   errors.append(f"URL unreachable (`{url}`): {exc}")
           summary = "### Automated Submission Vetting\n\n"

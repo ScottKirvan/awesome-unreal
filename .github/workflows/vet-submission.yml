@@ -44,13 +44,13 @@ jobs:
               counts[c] = counts.get(c, 0) + 1
           errors = []
           checked = []
-          bullet_re = re.compile(r"^\*\s+\[([^\]]+)\]\((https?://[^\s)]+)\)(?:\s+[-–—]{1,2}\s+.+)?$")
+          bullet_re = re.compile(r"^[-*]\s+\[([^\]]+)\]\((https?://[^\s)]+)\)(?:\s+[-–—]{1,2}\s+.+)?$")
           for line in added_lines:
-              if not line or line.startswith("#") or not line.startswith("* "):
+              if not line or line.startswith("#") or not (line.startswith("- ") or line.startswith("* ")):
                   continue
               m = bullet_re.match(line)
               if not m:
-                  errors.append(f"Invalid list item format: `{line}` (expected `* [Name](https://...) - Description`)")
+                  errors.append(f"Invalid list item format: `{line}` (expected `- [Name](https://...) - Description.`)")
                   continue
               name, url = m.group(1), m.group(2)
               if counts.get(canonicalize(url), 0) > 1:

@@ -132,9 +132,9 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [mqtt-utilities-unreal](https://github.com/NinevaStudios/mqtt-utilities-unreal) - MqttUtilities is a plugin for Unreal Engine intended to expose MQTT client functionality to blueprints.
 - [OWS](https://github.com/Dartanlla/OWS) - Open World Server system.
 - [PsWebServer](https://github.com/PushkinStudio/PsWebServer) - Civet web server integration plugin for Unreal Engine 4.
-- [RedwoodPlugins](https://github.com/RedwoodMMO/RedwoodPlugins) - Unreal Plugins to support the Redwood Multiplayer Backend.
 - [Socketer](https://github.com/How2Compute/Socketer) - A TCP socket blueprint library for Unreal Engine 4!
 - [socketio-client-ue4](https://github.com/getnamo/socketio-client-ue4) - Socket.io client plugin for Unreal Engine 4.
+- [SplatterVault Unreal SDK](https://github.com/splattervault/unreal-sdk) - Player sign-in (guests, email, Steam, Meta Quest), player data, in-game store, and dedicated server helpers for Unreal Engine 5.
 - [tcp-ue4](https://github.com/getnamo/tcp-ue4) - Convenience TCP wrapper for Unreal Engine 4.
 - [udp-ue4](https://github.com/getnamo/udp-ue4) - Convenience UDP wrapper for Unreal Engine 4.
 - [UE-DSSPlugin](https://github.com/sha3sha3/UE-DSSPlugin) - Scalable MMO servers instantiation, dungeon instantiation and player balancing subsystem for Unreal Engine.
@@ -250,6 +250,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/Mr-Mannequins-Tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
 - [Retargeting Mixamo Animation Tool](http://terribilisstudio.fr/converter) - Open-source Unreal Engine resource.
 - [sublime-unreal-snippets](https://github.com/awforsythe/sublime-unreal-snippets) - A collection of Sublime Text 3 snippets for writing Unreal Engine 4 game code.
+- [unreal-engine-skills](https://github.com/multipliedtwice/unreal-engine-skills) - Open-source agent skills (Claude Code, Codex, Gemini CLI) correcting common AI coding mistakes for Unreal Engine 5.9.
 - [Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) - Open-source MCP server connecting AI agents (Claude, Cursor, GitHub Copilot, Gemini, and more) to Unreal Engine 5.7, editor and runtime (C++ plugin + .NET sidecar).
 - [vscode-unreal-snippets](https://github.com/pseuplex/vscode-unreal-snippets) - Unreal Engine snippets based on https://GitHub.com/awforsythe/sublime-unreal-snippets.
 
@@ -307,10 +308,10 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### Guides, Cheat Sheets & Reference
 
-- [awesome-unreal](https://github.com/insthync/awesome-unreal) - A categorized collection of awesome opensource Unreal Engine 4 and 5 repos.
 - [Game Development & Unreal Engine Programming Guide](https://github.com/ikrima/gamedevguide) - Https://ikrima.dev.
 - [GASDocumentation](https://github.com/tranek/GASDocumentation) - My understanding of Unreal Engine 4's GameplayAbilitySystem plugin with a simple multiplayer sample project.
 - [Guide-UnrealEngine](https://github.com/MrRobinOfficial/Guide-UnrealEngine) - This repository is designed to help developers learn how to get started with Unreal Engine. This project includes tutorials and examples for using these tools with the Unreal Engine and C++.
+- [How to use Claude Code with Unreal Engine](https://starterloot.com/guides/how-to-use-claude-code-with-unreal-engine/) - Beginner setup guide for connecting Claude Code to Unreal Editor with Epic's Unreal MCP plugin.
 - [RespawnStack](https://respawnstack.com/) - Curated directory of AI tools for game development (art, audio, code, production).
 - [UE4-CheatSheet](https://github.com/jbtronics/UE4-CheatSheet) - An Cheat Sheet for Unreal Engine 4 C++ programming, licensed under CC BY-NC-SA 4.0.
 - [UE4-Plugin-Resources](https://github.com/Sythenz/UE4-Plugin-Resources) - A list of community resources for Slate, Graphs, and UE4 Plugin Development.

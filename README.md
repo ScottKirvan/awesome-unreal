@@ -132,6 +132,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [mqtt-utilities-unreal](https://github.com/NinevaStudios/mqtt-utilities-unreal) - MqttUtilities is a plugin for Unreal Engine intended to expose MQTT client functionality to blueprints.
 - [OWS](https://github.com/Dartanlla/OWS) - Open World Server system.
 - [PsWebServer](https://github.com/PushkinStudio/PsWebServer) - Civet web server integration plugin for Unreal Engine 4.
+- [RedwoodPlugins](https://github.com/RedwoodMMO/RedwoodPlugins) - Unreal plugins to support the Redwood Multiplayer Backend.
 - [Socketer](https://github.com/How2Compute/Socketer) - A TCP socket blueprint library for Unreal Engine 4!
 - [socketio-client-ue4](https://github.com/getnamo/socketio-client-ue4) - Socket.io client plugin for Unreal Engine 4.
 - [SplatterVault Unreal SDK](https://github.com/splattervault/unreal-sdk) - Player sign-in (guests, email, Steam, Meta Quest), player data, in-game store, and dedicated server helpers for Unreal Engine 5.

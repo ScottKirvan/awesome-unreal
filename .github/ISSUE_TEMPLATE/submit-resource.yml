@@ -22,53 +22,29 @@ body:
   - type: dropdown
     id: category
     attributes:
-      label: Category
-      description: Which category in README.md does this belong to?
+      label: Category & Subcategory
+      description: Which category and subcategory in README.md does this belong to?
       options:
-        - Ability System
-        - AI
-        - Anti Cheat / Cheat
-        - Build Tools and CI
-        - Camera
-        - Character Movement
-        - Controller
-        - Pawn
-        - Physic
-        - Plugin
-        - Data Exporter
-        - Database Connector
-        - Editor
-        - Effects
-        - Framework
-        - Game Data
-        - Game Environment
-        - Gameplay
-        - Game Save
-        - Graphics
-        - Graphics Compute Plugins
-        - Importer / Runtime Data Loader
-        - Localization
-        - Machine Learning
-        - Mobile
-        - Modding
-        - Networking
-        - Node
-        - Online Services
-        - Physics
-        - Project templates
-        - Scripting
-        - Serializing
-        - Sound
-        - Voice
-        - VR
-        - UI
-        - Utilities
-        - Template
-        - Text Editor Extensions
-        - Text Formatter/Parser
-        - Tools
-        - Tweens / Object Movements
-        - Documents
+        - Plugins > AI & Machine Learning
+        - Plugins > Audio & Voice
+        - Plugins > Data, Serialization & Databases
+        - Plugins > Editor
+        - Plugins > Gameplay & Ability Systems
+        - Plugins > Graphics, Animation & VFX
+        - Plugins > Movement, Camera & Physics
+        - Plugins > Networking & Online Services
+        - Plugins > Platform & XR
+        - Plugins > Scripting & Nodes
+        - Plugins > UI & Localization
+        - Plugins > Utilities
+        - Plugins > World & Environment
+        - Tools & Integrations > Build, CI & Containers
+        - Tools & Integrations > IDE & DCC Extensions
+        - Tools & Integrations > Diagnostics, Modding & Web Tools
+        - Assets & Media > Terrain, 3D & Materials
+        - Templates & Sample Projects > Project & Plugin Templates
+        - Templates & Sample Projects > Sample Games & Systems
+        - Documentation & Learning > Guides, Cheat Sheets & Reference
     validations:
       required: true
   - type: input

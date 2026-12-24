@@ -31,42 +31,62 @@ jobs:
               return m.group(1).strip() if m else ""
           name = extract("Resource Name")
           url = extract("Repository or Resource URL")
-          category = extract("Category")
+          category_raw = extract("Category & Subcategory") or extract("Category")
           desc = extract("Short Description")
-          if not (name and url and category and desc):
+          if not (name and url and category_raw and desc):
               print("Missing required fields in issue body.")
               sys.exit(1)
+          if not desc.endswith((".", "!", "?")):
+              desc += "."
           slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")[:40] or f"item-{issue_num}"
           branch = f"submit/{slug}-{issue_num}"
           subprocess.run(["git", "config", "user.name", "github-actions[bot]"], check=True)
           subprocess.run(["git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com"], check=True)
-          subprocess.run(["git", "checkout", "-b", branch, "origin/master"], check=True)
+          subprocess.run(["git", "checkout", "-b", branch, "origin/main"], check=True)
           with open("README.md", "r", encoding="utf-8") as f:
               content = f.read()
           nl = "\r\n" if "\r\n" in content else "\n"
           lines = content.splitlines()
-          target_header = f"## {category}"
-          entry = f"* [{name}]({url}) - {desc}"
-          idx = next((i for i, l in enumerate(lines) if l.strip() == target_header), None)
-          if idx is None:
-              print(f"Category '{target_header}' not found in README.md")
+          if " > " in category_raw:
+              top_cat, sub_cat = [p.strip() for p in category_raw.split(" > ", 1)]
+          else:
+              top_cat, sub_cat = category_raw.strip(), ""
+          top_idx = next((i for i, l in enumerate(lines) if l.strip() == f"## {top_cat}"), None)
+          if top_idx is None:
+              print(f"Category '## {top_cat}' not found in README.md")
               sys.exit(1)
-          insert_at = idx + 1
-          while insert_at < len(lines) and not lines[insert_at].startswith("## "):
-              insert_at += 1
-          while insert_at > idx + 1 and lines[insert_at - 1].strip() == "":
-              insert_at -= 1
+          section_end = top_idx + 1
+          while section_end < len(lines) and not lines[section_end].startswith("## "):
+              section_end += 1
+          if sub_cat:
+              sub_idx = next(
+                  (i for i in range(top_idx + 1, section_end) if lines[i].strip() == f"### {sub_cat}"),
+                  None,
+              )
+              if sub_idx is None:
+                  print(f"Subcategory '### {sub_cat}' not found under '## {top_cat}'")
+                  sys.exit(1)
+              insert_at = sub_idx + 1
+              while insert_at < section_end and not lines[insert_at].startswith("### "):
+                  insert_at += 1
+              while insert_at > sub_idx + 1 and lines[insert_at - 1].strip() == "":
+                  insert_at -= 1
+          else:
+              insert_at = section_end
+              while insert_at > top_idx + 1 and lines[insert_at - 1].strip() == "":
+                  insert_at -= 1
+          entry = f"- [{name}]({url}) - {desc}"
           lines.insert(insert_at, entry)
           with open("README.md", "w", encoding="utf-8") as f:
               f.write(nl.join(lines) + nl)
           subprocess.run(["git", "add", "README.md"], check=True)
-          subprocess.run(["git", "commit", "-m", f"Add {name} under {category}"], check=True)
+          subprocess.run(["git", "commit", "-m", f"Add {name} under {category_raw}"], check=True)
           subprocess.run(["git", "push", "origin", branch], check=True)
           subprocess.run([
               "gh", "pr", "create",
               "--base", "main",
               "--head", branch,
               "--title", f"Add {name}",
-              "--body", f"Automated PR from submission issue #{issue_num}.\n\n- **Category:** {category}\n- **URL:** {url}\n- **Description:** {desc}\n\nCloses #{issue_num}"
+              "--body", f"Automated PR from submission issue #{issue_num}.\n\n- **Category:** {category_raw}\n- **URL:** {url}\n- **Description:** {desc}\n\nCloses #{issue_num}"
           ], check=True)
           PY

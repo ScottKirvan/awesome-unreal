@@ -308,6 +308,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### Guides, Cheat Sheets & Reference
 
+- [awesome-unreal](https://github.com/insthync/awesome-unreal) - Categorized collection of open-source Unreal Engine 4 and 5 repositories.
 - [Game Development & Unreal Engine Programming Guide](https://github.com/ikrima/gamedevguide) - Https://ikrima.dev.
 - [GASDocumentation](https://github.com/tranek/GASDocumentation) - My understanding of Unreal Engine 4's GameplayAbilitySystem plugin with a simple multiplayer sample project.
 - [Guide-UnrealEngine](https://github.com/MrRobinOfficial/Guide-UnrealEngine) - This repository is designed to help developers learn how to get started with Unreal Engine. This project includes tutorials and examples for using these tools with the Unreal Engine and C++.

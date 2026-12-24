@@ -1,4 +1,4 @@
-# Archived & Unmaintained Resources
+# Archived Resources
 
 Repositories from the main list that have been archived on GitHub.
 

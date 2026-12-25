@@ -22,6 +22,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
   - [Build, CI & Containers](#build-ci--containers)
   - [IDE & DCC Extensions](#ide--dcc-extensions)
   - [Diagnostics, Modding & Web Tools](#diagnostics-modding--web-tools)
+- [Engine Forks](#engine-forks)
+  - [Engine Builds & Language Integrations](#engine-builds--language-integrations)
 - [Assets & Media](#assets--media)
   - [Terrain, 3D & Materials](#terrain-3d--materials)
 - [Templates & Sample Projects](#templates--sample-projects)
@@ -176,7 +178,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [Unreal.hx](https://github.com/proletariatgames/unreal.hx) - Haxe Integration for Unreal.
 - [Unreal.js](https://github.com/ncsoft/Unreal.js) - JavaScript runtime built for Unreal Engine 4.
 - [UnrealCLR](https://github.com/nxrighthere/UnrealCLR) - Unreal Engine 4 .NET Core integration.
-- [UnrealEngine-Angelscript](https://github.com/Hazelight/UnrealEngine-Angelscript) - Angelscript Integration for Unreal Engine (__Note:__ Private repository, due to being a direct fork of the Unreal Engine source code. In order to view the repository, you must join the Epic Games organization. Learn how to do so [here](https://www.unrealengine.com/en-US/ue4-on-GitHub)).
 - [UnrealEnginePython](https://github.com/20tab/UnrealEnginePython) - Embed Python in Unreal Engine 4.
 
 ### UI & Localization
@@ -260,6 +261,12 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ue-remote-exec](https://github.com/rfioly/ue-remote-exec) - Dependency-free Python client for the editor's built-in Python Remote Execution channel, plus a diagnostic that bisects discovery failures and a write-up of five undocumented traps in the protocol.
 - [ue5-doctor](https://veristrux.com/ue5-doctor-demo.html) - Free zero-signup browser analyzer (and commercial CLI) for Unreal Engine 5.4-5.9 UBT, UAT, and Cook logs; maps `LNK2019`/`LNK2001` errors to missing `Build.cs` modules, flags memory-heavy `DefaultEngine.ini` settings, and checks `.uproject` plugin bloat.
 - [Unreal-Library](https://github.com/EliotVU/Unreal-Library) - UE Explorer's library for parsing data from games built with the Unreal Engine.
+
+## Engine Forks
+
+### Engine Builds & Language Integrations
+
+- [UnrealEngine-Angelscript](https://github.com/Hazelight/UnrealEngine-Angelscript) - Angelscript Integration for Unreal Engine (__Note:__ Private repository, due to being a direct fork of the Unreal Engine source code. In order to view the repository, you must join the Epic Games organization. Learn how to do so [here](https://www.unrealengine.com/en-US/ue4-on-GitHub)).
 
 ## Assets & Media
 

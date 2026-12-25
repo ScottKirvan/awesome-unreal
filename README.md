@@ -79,7 +79,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemEditorUtilities](https://github.com/RemRemRemRe/RemEditorUtilities) - Utilities for editor customization.
 - [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils) - Editor plugin of quality-of-life tools: jump to project files on disk, restart or reload the project in one click, and keep settings persistent between editor sessions. Also ships a runtime Blueprint library for JSON, file IO, config access, debug logging and Blueprint reflection.
-- [TextAsset](https://github.com/ScottKirvan/TextAsset) - Fork of Epic's TextAsset plugin updated for UE 4.26. Adds a text asset type and editor for keeping notes in a project or reading text from Blueprints, and shows how to add a custom asset type with factories and Content Browser actions.
 - [UE4-Node-Graph-Assistant](https://github.com/pdlogingithub/UE4-Node-Graph-Assistant) - A plugin to help you to create node graph faster and easier in Unreal Engine 4.
 - [UE5-DiscordEditor](https://github.com/ScottKirvan/UE5-DiscordEditor) - Discord Rich Presence for the Unreal Engine 5 editor (Win64). Off by default to keep project names private.
 - [UEAgent](https://github.com/CarlxsMG/UEAgent) - MCP server built into the editor: 2,000+ tools that let AI agents like Claude Code create and edit Blueprints, materials, levels, Niagara and animation, with every change read back and verified.
@@ -299,6 +298,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ParagonUIPrototyping](https://github.com/roman-dzieciol/ParagonUIPrototyping) - Paragon UI Prototyping using UE4.11 UMG.
 - [Quests](https://github.com/angelhodar/OpenRPG_Quest) - Efficient and rich featured quests system for Unreal Engine 4.
 - [Stats + Attributes](https://github.com/angelhodar/OpenRPG_Stats) - A powerful stats, attributes, leveling system and much more for Unreal Engine 4!
+- [TextAsset](https://github.com/ScottKirvan/TextAsset) - Sample plugin showing how to add a new content asset type to Unreal: asset editor, factories and Content Browser actions. The asset stores a text string for notes or Blueprint use. Fork of Epic's TextAsset, updated for UE 4.26.
 - [ToolExample](https://github.com/ScottKirvan/ToolExample) - Step-by-step C++ examples of Unreal editor tools: menus, dockable tabs, custom Details panels, custom asset types with import and reimport, editor modes, viewport widgets and project settings. An updated fork of lxjk/ToolExample with branches from UE 4.23 to 5.x.
 - [UE4-AuroraEffect](https://github.com/Andicraft/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
 - [ue4-canvas-gui](https://github.com/MaddyOff/ue4-canvas-gui) - It's a simple Canvas GUI for Unreal Engine 4 with mouse operation.

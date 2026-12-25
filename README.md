@@ -269,6 +269,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### Terrain, 3D & Materials
 
+- [ScooterAssetLib](https://github.com/ScottKirvan/ScooterAssetLib) - UE5 content library plugin: a look-dev calibration Blueprint (Macbeth chart, chrome and matte shader balls), utility material functions, a spherical lens post-process material, and test meshes (cyclorama, shader ball, posed human). MIT, with a few CC-licensed assets.
 - [TerraKit](https://github.com/khanglvm/terrakit) - Open-source (MIT) 16-bit hydraulically eroded UE5 Landscape heightmaps (.r16 + PNG-16), aligned RGBA splatmaps, normals, and WebGL2 3D viewer.
 
 ## Templates & Sample Projects

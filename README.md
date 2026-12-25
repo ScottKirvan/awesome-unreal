@@ -78,7 +78,10 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ProjectExodus](https://github.com/NegInfinity/ProjectExodus) - Project Exodus - Unity to Unreal scene/project transfer tool.
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemEditorUtilities](https://github.com/RemRemRemRe/RemEditorUtilities) - Utilities for editor customization.
+- [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils) - Editor plugin of quality-of-life tools: jump to project files on disk, restart or reload the project in one click, and keep settings persistent between editor sessions. Also ships a runtime Blueprint library for JSON, file IO, config access, debug logging and Blueprint reflection.
+- [TextAsset](https://github.com/ScottKirvan/TextAsset) - Fork of Epic's TextAsset plugin updated for UE 4.26. Adds a text asset type and editor for keeping notes in a project or reading text from Blueprints, and shows how to add a custom asset type with factories and Content Browser actions.
 - [UE4-Node-Graph-Assistant](https://github.com/pdlogingithub/UE4-Node-Graph-Assistant) - A plugin to help you to create node graph faster and easier in Unreal Engine 4.
+- [UE5-DiscordEditor](https://github.com/ScottKirvan/UE5-DiscordEditor) - Discord Rich Presence for the Unreal Engine 5 editor (Win64). Off by default to keep project names private.
 - [UEAgent](https://github.com/CarlxsMG/UEAgent) - MCP server built into the editor: 2,000+ tools that let AI agents like Claude Code create and edit Blueprints, materials, levels, Niagara and animation, with every change read back and verified.
 
 ### Gameplay & Ability Systems
@@ -101,6 +104,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [GhostMeshPlugin](https://github.com/NoahZuo/GhostMeshPlugin) - This is a UE4 plugin that can create ghost mesh in Unreal Engine 4.
 - [NiagaraUIRenderer](https://github.com/SourySK/NiagaraUIRenderer) - Niagara UI Renderer | Free Plugin for Unreal Engine.
 - [RealtimeMeshComponent](https://github.com/TriAxis-Games/RealtimeMeshComponent) - Unreal Engine 5 plugin component for rendering runtime generated content.
+- [sk_HLSLMaterial](https://github.com/ScottKirvan/sk_HLSLMaterial) - Work-in-progress fork of HLSLMaterial, which generates material functions from HLSL files. Aims for simpler `#include`s, full .usf/.ush parsing (functions with return values) and faster shader iteration.
 
 ### Movement, Camera & Physics
 
@@ -312,6 +316,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [Guide-UnrealEngine](https://github.com/MrRobinOfficial/Guide-UnrealEngine) - This repository is designed to help developers learn how to get started with Unreal Engine. This project includes tutorials and examples for using these tools with the Unreal Engine and C++.
 - [How to use Claude Code with Unreal Engine](https://starterloot.com/guides/how-to-use-claude-code-with-unreal-engine/) - Beginner setup guide for connecting Claude Code to Unreal Editor with Epic's Unreal MCP plugin.
 - [RespawnStack](https://respawnstack.com/) - Curated directory of AI tools for game development (art, audio, code, production).
+- [ToolExample](https://github.com/ScottKirvan/ToolExample) - Step-by-step C++ examples of Unreal editor tools: menus, dockable tabs, custom Details panels, custom asset types with import and reimport, editor modes, viewport widgets and project settings. An updated fork of lxjk/ToolExample with branches from UE 4.23 to 5.x.
 - [UE4-CheatSheet](https://github.com/jbtronics/UE4-CheatSheet) - An Cheat Sheet for Unreal Engine 4 C++ programming, licensed under CC BY-NC-SA 4.0.
 - [UE4-Plugin-Resources](https://github.com/shaderwitch/UE4-Plugin-Resources) - A list of community resources for Slate, Graphs, and UE4 Plugin Development.
 - [unrealcpp](https://github.com/Harrison1/unrealcpp) - Unreal Engine 4 C++ examples.

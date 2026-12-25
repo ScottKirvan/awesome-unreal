@@ -298,6 +298,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ParagonUIPrototyping](https://github.com/roman-dzieciol/ParagonUIPrototyping) - Paragon UI Prototyping using UE4.11 UMG.
 - [Quests](https://github.com/angelhodar/OpenRPG_Quest) - Efficient and rich featured quests system for Unreal Engine 4.
 - [Stats + Attributes](https://github.com/angelhodar/OpenRPG_Stats) - A powerful stats, attributes, leveling system and much more for Unreal Engine 4!
+- [ToolExample](https://github.com/ScottKirvan/ToolExample) - Step-by-step C++ examples of Unreal editor tools: menus, dockable tabs, custom Details panels, custom asset types with import and reimport, editor modes, viewport widgets and project settings. An updated fork of lxjk/ToolExample with branches from UE 4.23 to 5.x.
 - [UE4-AuroraEffect](https://github.com/Andicraft/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
 - [ue4-canvas-gui](https://github.com/MaddyOff/ue4-canvas-gui) - It's a simple Canvas GUI for Unreal Engine 4 with mouse operation.
 - [Ue4MarchingCubes](https://github.com/mishanyaqq/Ue4MarchingCubes) - 3D Perlin Noise using Marching cubes algorithm for Unreal Engine 4.
@@ -316,7 +317,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [Guide-UnrealEngine](https://github.com/MrRobinOfficial/Guide-UnrealEngine) - This repository is designed to help developers learn how to get started with Unreal Engine. This project includes tutorials and examples for using these tools with the Unreal Engine and C++.
 - [How to use Claude Code with Unreal Engine](https://starterloot.com/guides/how-to-use-claude-code-with-unreal-engine/) - Beginner setup guide for connecting Claude Code to Unreal Editor with Epic's Unreal MCP plugin.
 - [RespawnStack](https://respawnstack.com/) - Curated directory of AI tools for game development (art, audio, code, production).
-- [ToolExample](https://github.com/ScottKirvan/ToolExample) - Step-by-step C++ examples of Unreal editor tools: menus, dockable tabs, custom Details panels, custom asset types with import and reimport, editor modes, viewport widgets and project settings. An updated fork of lxjk/ToolExample with branches from UE 4.23 to 5.x.
 - [UE4-CheatSheet](https://github.com/jbtronics/UE4-CheatSheet) - An Cheat Sheet for Unreal Engine 4 C++ programming, licensed under CC BY-NC-SA 4.0.
 - [UE4-Plugin-Resources](https://github.com/shaderwitch/UE4-Plugin-Resources) - A list of community resources for Slate, Graphs, and UE4 Plugin Development.
 - [unrealcpp](https://github.com/Harrison1/unrealcpp) - Unreal Engine 4 C++ examples.

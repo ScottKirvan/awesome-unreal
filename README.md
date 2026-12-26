@@ -63,6 +63,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ue4_runtimeimageloader](https://github.com/RaiaN/RuntimeImageLoader) - Load images and GIFs into Unreal Engine at runtime without hitches.
 - [ue4-export-nav-data](https://github.com/hxhb/ue4-export-nav-data) - Export ue4 navigation data to outside.
 - [ue4-protobuf](https://github.com/hxhb/ue4-protobuf) - This is an Unreal Engine 4 plugin that integrates Protobuf into the project without requiring you to add system PATH or anything else.
+- [UE_ScooterJSON](https://github.com/ScottKirvan/UE_ScooterJSON) - Blueprint nodes that create, parse, merge and format JSON in plain strings, and load, save and append text files in the project's Saved or Content folder or the user's Documents folder. Works in the editor and packaged games, and from C++ and Python. UE 5.4-5.9 on Windows, macOS, Linux and Android.
 - [UEAssimp](https://github.com/irajsb/UE4_Assimp) - Assimp Mesh Importer for UE.
 - [unreal-bp-csv-parsing](https://github.com/Incanta/unreal-bp-csv-parsing) - Unreal Engine plugin that adds CSV parsing blueprint nodes.
 
@@ -78,7 +79,9 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ProjectExodus](https://github.com/NegInfinity/ProjectExodus) - Project Exodus - Unity to Unreal scene/project transfer tool.
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemEditorUtilities](https://github.com/RemRemRemRe/RemEditorUtilities) - Utilities for editor customization.
+- [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils) - Editor plugin of quality-of-life tools: restart the editor with a hotkey, open the project folder on disk, keep editor preferences and viewport defaults across projects, Content Browser bookmarks, copy Engine and plugin assets into a project with their dependencies, startup console commands, and settings export and import. Also ships a runtime Blueprint library for config access, debug logging, Blueprint reflection and placeholder text. UE 5.4-5.9, with branches for older versions.
 - [UE4-Node-Graph-Assistant](https://github.com/pdlogingithub/UE4-Node-Graph-Assistant) - A plugin to help you to create node graph faster and easier in Unreal Engine 4.
+- [UE5-DiscordEditor](https://github.com/ScottKirvan/UE5-DiscordEditor) - Discord Rich Presence for the Unreal Engine 5 editor (Win64). Off by default to keep project names private.
 - [UEAgent](https://github.com/CarlxsMG/UEAgent) - MCP server built into the editor: 2,000+ tools that let AI agents like Claude Code create and edit Blueprints, materials, levels, Niagara and animation, with every change read back and verified.
 
 ### Gameplay & Ability Systems
@@ -101,6 +104,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [GhostMeshPlugin](https://github.com/NoahZuo/GhostMeshPlugin) - This is a UE4 plugin that can create ghost mesh in Unreal Engine 4.
 - [NiagaraUIRenderer](https://github.com/SourySK/NiagaraUIRenderer) - Niagara UI Renderer | Free Plugin for Unreal Engine.
 - [RealtimeMeshComponent](https://github.com/TriAxis-Games/RealtimeMeshComponent) - Unreal Engine 5 plugin component for rendering runtime generated content.
+- [sk_HLSLMaterial](https://github.com/ScottKirvan/sk_HLSLMaterial) - Work-in-progress fork of HLSLMaterial, which generates material functions from HLSL files. Aims for simpler `#include`s, full .usf/.ush parsing (functions with return values) and faster shader iteration.
 
 ### Movement, Camera & Physics
 
@@ -251,6 +255,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### Diagnostics, Modding & Web Tools
 
 - [Almighty](https://almighty.you/guides/import-glb-fbx-unreal-engine) - In-browser AI text-to-3D and image-to-3D generator exporting GLB/FBX/OBJ/STL with a UE5 import guide and free local GLB-to-FBX converter.
+- [AwesomeUnreal-CodeReview](https://github.com/ScottKirvan/AwesomeUnreal-CodeReview) - Static review for Unreal plugin repos that never compiles or runs the code. Scores Safety (committed binaries, build hooks, risky `.Build.cs` and C++ capabilities), Code Quality, UE Style and Repo Health from 0 to 100, with a breakdown for each check. Run it locally on your own plugin, or as a GitHub Actions workflow against any public repo.
 - [LocalizationUE4](https://github.com/rionix/LocalizationUE4) - Translation Editor for Unreal Engine 4.
 - [micromegas](https://github.com/madesroches/micromegas) - Complete observability stack for UE5: instrumentation plugin, ingestion, SQL analytics and Grafana/notebook dashboards for logs, metrics and traces.
 - [Mint Polycount Checker](https://mint.gg/polycount-checker) - Free in-browser GLB/glTF triangle, vertex, draw-call, texture-memory and file-size counter with per-platform budget verdicts, useful before importing assets into Unreal Engine.
@@ -265,6 +270,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### Terrain, 3D & Materials
 
+- [ScooterAssetLib](https://github.com/ScottKirvan/ScooterAssetLib) - UE5 content library plugin: a look-dev calibration Blueprint (Macbeth chart, chrome and matte shader balls), utility material functions, a spherical lens post-process material, and test meshes (cyclorama, shader ball, posed human). MIT, with a few CC-licensed assets.
 - [TerraKit](https://github.com/khanglvm/terrakit) - Open-source (MIT) 16-bit hydraulically eroded UE5 Landscape heightmaps (.r16 + PNG-16), aligned RGBA splatmaps, normals, and WebGL2 3D viewer.
 
 ## Templates & Sample Projects
@@ -294,6 +300,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ParagonUIPrototyping](https://github.com/roman-dzieciol/ParagonUIPrototyping) - Paragon UI Prototyping using UE4.11 UMG.
 - [Quests](https://github.com/angelhodar/OpenRPG_Quest) - Efficient and rich featured quests system for Unreal Engine 4.
 - [Stats + Attributes](https://github.com/angelhodar/OpenRPG_Stats) - A powerful stats, attributes, leveling system and much more for Unreal Engine 4!
+- [TextAsset](https://github.com/ScottKirvan/TextAsset) - Sample plugin showing how to add a new content asset type to Unreal: asset editor, factories and Content Browser actions. The asset stores a text string for notes or Blueprint use. Fork of Epic's TextAsset, updated for UE 4.26.
+- [ToolExample](https://github.com/ScottKirvan/ToolExample) - Step-by-step C++ examples of Unreal editor tools: menus, dockable tabs, custom Details panels, custom asset types with import and reimport, editor modes, viewport widgets and project settings. An updated fork of lxjk/ToolExample with branches from UE 4.23 to 5.x.
 - [UE4-AuroraEffect](https://github.com/Andicraft/UE4-AuroraEffect) - A raymarched aurora borealis effect for Unreal 4.
 - [ue4-canvas-gui](https://github.com/MaddyOff/ue4-canvas-gui) - It's a simple Canvas GUI for Unreal Engine 4 with mouse operation.
 - [Ue4MarchingCubes](https://github.com/mishanyaqq/Ue4MarchingCubes) - 3D Perlin Noise using Marching cubes algorithm for Unreal Engine 4.

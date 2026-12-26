@@ -63,6 +63,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ue4_runtimeimageloader](https://github.com/RaiaN/RuntimeImageLoader) - Load images and GIFs into Unreal Engine at runtime without hitches.
 - [ue4-export-nav-data](https://github.com/hxhb/ue4-export-nav-data) - Export ue4 navigation data to outside.
 - [ue4-protobuf](https://github.com/hxhb/ue4-protobuf) - This is an Unreal Engine 4 plugin that integrates Protobuf into the project without requiring you to add system PATH or anything else.
+- [UE_ScooterJSON](https://github.com/ScottKirvan/UE_ScooterJSON) - Blueprint nodes that create, parse, merge and format JSON in plain strings, and load, save and append text files in the project's Saved or Content folder or the user's Documents folder. Works in the editor and packaged games, and from C++ and Python. UE 5.4-5.9 on Windows, macOS, Linux and Android.
 - [UEAssimp](https://github.com/irajsb/UE4_Assimp) - Assimp Mesh Importer for UE.
 - [unreal-bp-csv-parsing](https://github.com/Incanta/unreal-bp-csv-parsing) - Unreal Engine plugin that adds CSV parsing blueprint nodes.
 
@@ -78,7 +79,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ProjectExodus](https://github.com/NegInfinity/ProjectExodus) - Project Exodus - Unity to Unreal scene/project transfer tool.
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemEditorUtilities](https://github.com/RemRemRemRe/RemEditorUtilities) - Utilities for editor customization.
-- [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils) - Editor plugin of quality-of-life tools: jump to project files on disk, restart or reload the project in one click, and keep settings persistent between editor sessions. Also ships a runtime Blueprint library for JSON, file IO, config access, debug logging and Blueprint reflection.
+- [ScooterUtils](https://github.com/ScottKirvan/ScooterUtils) - Editor plugin of quality-of-life tools: restart the editor with a hotkey, open the project folder on disk, keep editor preferences and viewport defaults across projects, Content Browser bookmarks, copy Engine and plugin assets into a project with their dependencies, startup console commands, and settings export and import. Also ships a runtime Blueprint library for config access, debug logging, Blueprint reflection and placeholder text. UE 5.4-5.9, with branches for older versions.
 - [UE4-Node-Graph-Assistant](https://github.com/pdlogingithub/UE4-Node-Graph-Assistant) - A plugin to help you to create node graph faster and easier in Unreal Engine 4.
 - [UE5-DiscordEditor](https://github.com/ScottKirvan/UE5-DiscordEditor) - Discord Rich Presence for the Unreal Engine 5 editor (Win64). Off by default to keep project names private.
 - [UEAgent](https://github.com/CarlxsMG/UEAgent) - MCP server built into the editor: 2,000+ tools that let AI agents like Claude Code create and edit Blueprints, materials, levels, Niagara and animation, with every change read back and verified.

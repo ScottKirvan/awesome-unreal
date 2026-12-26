@@ -255,6 +255,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 ### Diagnostics, Modding & Web Tools
 
 - [Almighty](https://almighty.you/guides/import-glb-fbx-unreal-engine) - In-browser AI text-to-3D and image-to-3D generator exporting GLB/FBX/OBJ/STL with a UE5 import guide and free local GLB-to-FBX converter.
+- [AwesomeUnreal-CodeReview](https://github.com/ScottKirvan/AwesomeUnreal-CodeReview) - Static review for Unreal plugin repos that never compiles or runs the code. Scores Safety (committed binaries, build hooks, risky `.Build.cs` and C++ capabilities), Code Quality, UE Style and Repo Health from 0 to 100, with a breakdown for each check. Run it locally on your own plugin, or as a GitHub Actions workflow against any public repo.
 - [LocalizationUE4](https://github.com/rionix/LocalizationUE4) - Translation Editor for Unreal Engine 4.
 - [micromegas](https://github.com/madesroches/micromegas) - Complete observability stack for UE5: instrumentation plugin, ingestion, SQL analytics and Grafana/notebook dashboards for logs, metrics and traces.
 - [Mint Polycount Checker](https://mint.gg/polycount-checker) - Free in-browser GLB/glTF triangle, vertex, draw-call, texture-memory and file-size counter with per-platform budget verdicts, useful before importing assets into Unreal Engine.

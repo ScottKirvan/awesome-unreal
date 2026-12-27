@@ -14,3 +14,8 @@ jobs:
         with:
           node-version: '22'
       - run: npx --yes awesome-lint README.md
+      - name: Test description length check
+        working-directory: .github/scripts
+        run: python3 -m unittest -v test_check_description_length
+      - name: Check description length (300 characters max)
+        run: python3 .github/scripts/check_description_length.py README.md

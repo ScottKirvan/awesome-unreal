@@ -52,7 +52,7 @@ body:
     id: description
     attributes:
       label: Short Description
-      description: Concise one-line description (ideally noting UE version compatibility if known).
+      description: Concise one-line description, 300 characters max (ideally noting UE version compatibility if known).
       placeholder: UE5 networking helper plugin for character movement prediction.
     validations:
       required: true

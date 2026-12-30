@@ -1,9 +1,7 @@
 name: Push Vetted Submission Upstream
 
+# Run by hand for now; it opens an upstream PR only when started.
 on:
-  push:
-    branches: [main]
-    paths: ['README.md']
   workflow_dispatch:
     inputs:
       pr_number:
@@ -29,8 +27,8 @@ jobs:
           PR_NUMBER_INPUT: ${{ inputs.pr_number }}
         run: |
           if [ -z "${GH_TOKEN}" ]; then
-            echo "UPSTREAM_PR_TOKEN not set; skipping upstream PR."
-            exit 0
+            echo "::error::UPSTREAM_PR_TOKEN is not set, so no upstream PR can be opened."
+            exit 1
           fi
 
           if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ]; then

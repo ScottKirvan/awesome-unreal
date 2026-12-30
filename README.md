@@ -80,8 +80,10 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ProjectExodus](https://github.com/NegInfinity/ProjectExodus) - Project Exodus - Unity to Unreal scene/project transfer tool.
 - [RedTalaria](https://github.com/cdpred/RedTalaria) - An Unreal Engine plugin providing a set of Hermes endpoints.
 - [RemEditorUtilities](https://github.com/RemRemRemRe/RemEditorUtilities) - Utilities for editor customization.
+- [TypeMigrator](https://github.com/1SHAMAY1/Plugin-TypeMigrator) - UE 5.8+ editor plugin that exports Blueprints (CDO diffs, SCS, K2Node metadata) to Schema v2 JSON for automated analysis and C++ migration workflows (MIT).
 - [UE4-Node-Graph-Assistant](https://github.com/pdlogingithub/UE4-Node-Graph-Assistant) - A plugin to help you to create node graph faster and easier in Unreal Engine 4.
 - [UEAgent](https://github.com/CarlxsMG/UEAgent) - MCP server built into the editor: 2,000+ tools that let AI agents like Claude Code create and edit Blueprints, materials, levels, Niagara and animation, with every change read back and verified.
+- [Validate All Assets](https://github.com/1SHAMAY1/Plugin-ValidateAllAssets) - UE 5.8+ editor asset validator for corrupt assets, broken references, circular dependencies, redirectors, and multi-convention naming rules with incremental caching (MIT).
 
 ### Gameplay & Ability Systems
 
@@ -89,6 +91,9 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ArticyImporterForUnreal](https://github.com/ArticySoftware/Articy3ImporterForUnreal) - Articy Importer plugin for the Unreal Engine 4.
 - [Artillery](https://github.com/OversizedSunCoreDev/ArtilleryEco) - Determinism, abilities, threaded input processing, and state management primitives married to a core set of basic tools used to bind to a weapon, character, entity, effect, or actor in a compositional and elegant way.
 - [Dialogue System](https://gitlab.com/NotYetGames/DlgSystem) - The Dialogue System Plugin allows you to create simple as well as multi-branch dialogoues with the help of a graph editor.
+- [Gameplay Interaction Framework](https://github.com/1SHAMAY1/Plugin-GameplayInteractionFramework) - UE 5.8+ replicated interaction framework with atomic contention locks, TTL lease expiration, and latency-compensated hold validation (MIT).
+- [Gameplay Inventory Framework](https://github.com/1SHAMAY1/Plugin-GameplayInventoryFramework) - UE 5.8+ fragment-based inventory framework using PrimaryDataAssets and per-instance dynamic parameter isolation (MIT).
+- [Gameplay Quest Framework](https://github.com/1SHAMAY1/Plugin-GameplayQuestFramework) - UE 5.8+ zero-tick quest framework powered by inverted GameplayTag event routing and FastArraySerializer deltas (MIT).
 - [Meta Cheat Manager](https://github.com/JanSeliv/MetaCheatManager) - A plugin that allows to call cheats with custom meta names from the console command.
 - [mod.io](https://github.com/modio/modio-ue) - Unreal Engine Plugin for easily integrating mod.io into your game - the UGC management service for game developers.
 - [MounteaDialogueSystem](https://github.com/Mountea-Framework/MounteaDialogueSystem) - Modular dialogue system plugin for Unreal Engine.
@@ -109,6 +114,8 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [ALS-Community](https://github.com/PanicPetal/ALS-Community) - Replicated and optimized community version of Advanced Locomotion System V4 for Unreal Engine 4.26 with additional bug fixes.
 - [ALS-Refactored](https://github.com/Sixze/ALS-Refactored) - Completely reworked and improved C++ version of Advanced Locomotion System V4.
 - [Box3DUnreal](https://github.com/alattanzio/Box3DUnreal) - Box3D Physics for Unreal Engine.
+- [Character Locomotion System](https://github.com/1SHAMAY1/Plugin-CharacterLocomotionSystem) - UE 5.8+ multiplayer-replicated CharacterMovementComponent extension for parkour/locomotion states with compact bit-flag replication (MIT).
+- [Enhanced Camera System](https://github.com/1SHAMAY1/Plugin-EnhancedCameraSystem) - UE 5.8+ modular push/pop camera stack driven by GameplayTag DataAssets with anti-clipping occlusion caching and smooth FOV/location/rotation blending (MIT).
 - [Fresh Cooked Tweens](https://github.com/jdcook/fresh_cooked_tweens) - A tweening library for Unreal Engine that provide convenient curve equations to ease a value between a start and end, like a position, scale, color, anything you want to smoothly change.
 - [GASP-ALS](https://github.com/PolygonHive/GASPALS) - Game Animation Sample with ALS Layering.
 - [KawaiiPhysics](https://github.com/pafuhana1213/KawaiiPhysics) - Simple fake Physics for UnrealEngine4.
@@ -182,6 +189,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### UI & Localization
 
+- [Common Frontend UI](https://github.com/1SHAMAY1/Plugin-CommonFrontendUI) - UE 5.8+ CommonUI frontend framework with data-driven settings menus, weak-pointer-safe async actions, and per-tab hybrid auto-save/buffered apply modes (MIT).
 - [Custom Shape Button](https://github.com/JanSeliv/CustomShapeButton) - A plugin that allows the creation of buttons of any shape or form.
 - [Easy Localization Tool](https://github.com/zompi2/UE4EasyLocalizationTool) - Introduces a way simpler method of localizing game by simply importing CSV file into engine's localization files.
 - [FairyGUI-unreal](https://github.com/fairygui/FairyGUI-unreal) - A flexible UI framework for Unreal Engine.
@@ -213,6 +221,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [StevesUEHelpers](https://github.com/sinbad/StevesUEHelpers) - A plugin adding a bunch of common helper functionality that I use in my UE projects.
 - [SuperluminalPlugin](https://github.com/kitelightning/SuperluminalPlugin) - UE4 Plugin for Superluminal Profiler.
 - [UE-EasyJWT](https://github.com/sha3sha3/UE-EasyJWT) - JWT wrapper (Engine Sub-system) for Unreal Engine.
+- [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) - Collection of 8 standalone, MIT-licensed UE 5.8+ C++ plugins covering locomotion, camera, interaction, inventory, quests, UI, asset validation, and Blueprint inspection (124/124 passing headless tests).
 - [UnrealFastNoise](https://github.com/midgen/UnrealFastNoise) - Modular, Blueprint-friendly noise generation for UE4.
 - [UnrealFastNoise2](https://github.com/DoubleDeez/UnrealFastNoise2) - A plugin that wraps [FastNoise2](https://GitHub.com/Auburn/FastNoise2), allowing you to use the FastNoise2 library in blueprints.
 - [VictoryPlugin](https://github.com/EverNewJoy/VictoryPlugin) - Rama's Victory BP Plugin.
@@ -243,6 +252,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 
 ### IDE & DCC Extensions
 
+- [dcc-mcp-unreal](https://github.com/dcc-mcp/dcc-mcp-unreal) - MIT-licensed Unreal Engine MCP adapter built on dcc-mcp-core (embedded Python or standalone sidecar); requires a running Unreal Editor and Python >=3.9. Pre-Alpha (0.3.20) with capability-gated UE 4.18-5.9 detection and adaptation.
 - [Mr-Mannequins-Tools](https://github.com/Jim-Kroovy/mr_mannequins_tools) - An add-on for Blender 2.8+ that enables export and import of animations and character meshes to and from UE4 without the need for re-targeting within Unreal Engine.
 - [Retargeting Mixamo Animation Tool](https://terribilisstudio.fr/?section=MC) - Local Windows tool for converting Mixamo FBX rigs and animations for Unreal Engine, MetaHumans, and custom skeletons.
 - [sublime-unreal-snippets](https://github.com/awforsythe/sublime-unreal-snippets) - A collection of Sublime Text 3 snippets for writing Unreal Engine 4 game code.
@@ -256,10 +266,12 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [micromegas](https://github.com/madesroches/micromegas) - Complete observability stack for UE5: instrumentation plugin, ingestion, SQL analytics and Grafana/notebook dashboards for logs, metrics and traces.
 - [Mint Polycount Checker](https://mint.gg/polycount-checker) - Free in-browser GLB/glTF triangle, vertex, draw-call, texture-memory and file-size counter with per-platform budget verdicts, useful before importing assets into Unreal Engine.
 - [optick](https://github.com/bombomby/optick) - C++ Profiler For Games.
+- [PhysMat PBR Energy Calibrator](https://physmatlab.com/calibrator.html) - Free zero-upload browser-local IEC 61966-2-1 sRGB-to-Linear PBR albedo & metallic leak calibrator for UE5 Lumen and 0 KB LUT 4D Analytic SSS workflows ([benchmarks](https://github.com/physmat-lab/PhysMat-SSS)).
 - [PortXR](https://github.com/EncidXVII/PortXR) - Open-source VR mod for existing Unreal Engine 4.22 to 5.6, Unity and Godot games: stereo rendering and motion controls through OpenXR, added and removed per game from a desktop app. Early access; Unreal Engine support is experimental.
 - [UAssetAPI](https://github.com/atenfyr/UAssetAPI) - A low-level .NET library for reading and writing Unreal Engine 4 game assets.
 - [ue-remote-exec](https://github.com/rfioly/ue-remote-exec) - Dependency-free Python client for the editor's built-in Python Remote Execution channel, plus a diagnostic that bisects discovery failures and a write-up of five undocumented traps in the protocol.
 - [ue5-doctor](https://veristrux.com/ue5-doctor-demo.html) - Free zero-signup browser analyzer (and commercial CLI) for Unreal Engine 5.4-5.9 UBT, UAT, and Cook logs; maps `LNK2019`/`LNK2001` errors to missing `Build.cs` modules, flags memory-heavy `DefaultEngine.ini` settings, and checks `.uproject` plugin bloat.
+- [UE5 Skeleton Checker](https://cosindra.ai/tools/ue5-skeleton-checker) - Free in-browser check of an FBX, GLB or glTF character against the UE5 Manny skeleton: missing bones, Mixamo names, fingers, extra bones and the root. No account, the file is not uploaded.
 - [Unreal-Library](https://github.com/EliotVU/Unreal-Library) - UE Explorer's library for parsing data from games built with the Unreal Engine.
 
 ## Engine Forks

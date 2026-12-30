@@ -100,7 +100,6 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [RemAbilityUtility](https://github.com/RemRemRemRe/RemAbilityUtility) - Utilities for gameplay ability system.
 - [SUQS](https://github.com/sinbad/SUQS) - Steve's Unreal Quest System: data-driven quest system for UE4.
 - [ue4-targetsystemplugin](https://github.com/mklabs/ue4-targetsystemplugin) - UE4 Dark Souls inspired Camera Lock On / Targeting system plugin.
-- [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) - Collection of 8 standalone, MIT-licensed UE 5.8+ C++ plugins covering locomotion, camera, interaction, inventory, quests, UI, asset validation, and Blueprint inspection (124/124 passing headless tests).
 - [WeaponTrace-Unreal](https://github.com/getnamo/WeaponTrace-Unreal) - WeaponTracing plugin for reliable melee combat.
 
 ### Graphics, Animation & VFX
@@ -222,6 +221,7 @@ Open-source plugins, tools, assets, templates, and learning resources for Unreal
 - [StevesUEHelpers](https://github.com/sinbad/StevesUEHelpers) - A plugin adding a bunch of common helper functionality that I use in my UE projects.
 - [SuperluminalPlugin](https://github.com/kitelightning/SuperluminalPlugin) - UE4 Plugin for Superluminal Profiler.
 - [UE-EasyJWT](https://github.com/sha3sha3/UE-EasyJWT) - JWT wrapper (Engine Sub-system) for Unreal Engine.
+- [Unreal Essential Suite](https://github.com/1SHAMAY1/Unreal-Essential-Suite) - Collection of 8 standalone, MIT-licensed UE 5.8+ C++ plugins covering locomotion, camera, interaction, inventory, quests, UI, asset validation, and Blueprint inspection (124/124 passing headless tests).
 - [UnrealFastNoise](https://github.com/midgen/UnrealFastNoise) - Modular, Blueprint-friendly noise generation for UE4.
 - [UnrealFastNoise2](https://github.com/DoubleDeez/UnrealFastNoise2) - A plugin that wraps [FastNoise2](https://GitHub.com/Auburn/FastNoise2), allowing you to use the FastNoise2 library in blueprints.
 - [VictoryPlugin](https://github.com/EverNewJoy/VictoryPlugin) - Rama's Victory BP Plugin.

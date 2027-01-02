@@ -1,8 +1,11 @@
 name: Sync Upstream Mirror
 on:
   schedule:
-    - cron: '0 5 * * *' # Daily at 05:00 UTC
+    - cron: '17 * * * *' # Hourly; off the top of the hour, when scheduled runs are most often delayed
   workflow_dispatch:
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
 permissions:
   contents: write
   pull-requests: write
